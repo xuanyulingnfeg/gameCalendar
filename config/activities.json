@@ -19,8 +19,8 @@
   "gameData": {
     "zzz": {
       "calendarConfig": {
-        "startDate": "2026/10/21",
-        "endDate": "2026/12/02"
+        "startDate": "2026/12/02",
+        "endDate": "2027/01/13"
       },
       "activities": [
         {
@@ -50,9 +50,9 @@
           ]
         },
         {
-          "name": "天使应援大作战",
-          "startTime": "2026-09-09 11",
-          "endTime": "2026-11-30 04",
+          "name": "戏梦不知归处",
+          "startTime": "2026-12-02 11",
+          "endTime": "2027-01-12 04",
           "type": "orange",
           "icons": [],
           "hasDollarSign": false,
@@ -60,9 +60,9 @@
           "charIcons": []
         },
         {
-          "name": "怪奇诡屋惊魂记",
-          "startTime": "2026-10-22 10",
-          "endTime": "2026-11-30 04",
+          "name": "启幕编演：骑士初临、点映返礼、迷宫诡域：拍卖大亨",
+          "startTime": "2026-12-02 11",
+          "endTime": "2027-01-13 06",
           "type": "orange",
           "icons": [],
           "hasDollarSign": false,
@@ -70,10 +70,20 @@
           "charIcons": []
         },
         {
-          "name": "赛博圣手，出诊!",
-          "startTime": "2026-10-28 10",
-          "endTime": "2026-11-16 04",
-          "type": "gray",
+          "name": "特别访客",
+          "startTime": "2026-12-02 11",
+          "endTime": "2027-02-24 06",
+          "type": "orange",
+          "icons": [],
+          "hasDollarSign": false,
+          "hasCharIcon": false,
+          "charIcons": []
+        },
+        {
+          "name": "畅所欲言茶话会！",
+          "startTime": "2026-12-09 10",
+          "endTime": "2027-01-04 04",
+          "type": "orange",
           "icons": [],
           "hasDollarSign": false,
           "hasCharIcon": false,
@@ -81,8 +91,8 @@
         },
         {
           "name": "先遣赏金-区域巡防",
-          "startTime": "2026-11-04 04",
-          "endTime": "2026-11-09 04",
+          "startTime": "2026-12-14 04",
+          "endTime": "2026-12-19 04",
           "type": "gray",
           "icons": [],
           "hasDollarSign": false,
@@ -90,9 +100,9 @@
           "charIcons": []
         },
         {
-          "name": "跛脚乌鸦奇踪记",
-          "startTime": "2026-11-11 10",
-          "endTime": "2026-11-30 04",
+          "name": "心意不可思议！",
+          "startTime": "2026-12-16 10",
+          "endTime": "2027-01-04 04",
           "type": "gray",
           "icons": [],
           "hasDollarSign": false,
@@ -100,9 +110,19 @@
           "charIcons": []
         },
         {
-          "name": "修复吧！漂流画集",
-          "startTime": "2026-11-16 10",
-          "endTime": "2026-11-30 04",
+          "name": "满格音浪大作战",
+          "startTime": "2026-12-23 10",
+          "endTime": "2027-01-12 04",
+          "type": "gray",
+          "icons": [],
+          "hasDollarSign": false,
+          "hasCharIcon": false,
+          "charIcons": []
+        },
+        {
+          "name": "咔嚓！热点追踪！",
+          "startTime": "2027-01-01 10",
+          "endTime": "2027-01-12 04",
           "type": "gray",
           "icons": [],
           "hasDollarSign": false,
@@ -111,8 +131,8 @@
         },
         {
           "name": "数据悬赏-实战模拟",
-          "startTime": "2026-11-25 04",
-          "endTime": "2026-11-30 04",
+          "startTime": "2027-01-07 04",
+          "endTime": "2027-01-12 04",
           "type": "gray",
           "icons": [],
           "hasDollarSign": false,
