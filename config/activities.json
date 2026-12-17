@@ -219,8 +219,8 @@
     },
     "yh": {
       "calendarConfig": {
-        "startDate": "2026/11/05",
-        "endDate": "2026/12/17"
+        "startDate": "2026/12/17",
+        "endDate": "2027/01/28"
       },
       "activities": [
         {
@@ -261,56 +261,6 @@
           ]
         },
         {
-          "name": "「争锋赏宴·攻坚」、「运通全城」",
-          "startTime": "2026-11-05 11",
-          "endTime": "2026-12-17 06",
-          "type": "orange",
-          "icons": [],
-          "hasDollarSign": false,
-          "hasCharIcon": false,
-          "charIcons": []
-        },
-        {
-          "name": "「像素溢出」",
-          "startTime": "2026-11-09 05",
-          "endTime": "2026-11-16 05",
-          "type": "gray",
-          "icons": [],
-          "hasDollarSign": false,
-          "hasCharIcon": false,
-          "charIcons": []
-        },
-        {
-          "name": "「征途坦荡」",
-          "startTime": "2026-11-13 10",
-          "endTime": "2026-12-17 06",
-          "type": "orange",
-          "icons": [],
-          "hasDollarSign": false,
-          "hasCharIcon": false,
-          "charIcons": []
-        },
-        {
-          "name": "「夺金大作战」",
-          "startTime": "2026-11-16 05",
-          "endTime": "2026-11-30 05",
-          "type": "gray",
-          "icons": [],
-          "hasDollarSign": false,
-          "hasCharIcon": false,
-          "charIcons": []
-        },
-        {
-          "name": "「渔获大作战」",
-          "startTime": "2026-11-16 05",
-          "endTime": "2026-12-17 06",
-          "type": "orange",
-          "icons": [],
-          "hasDollarSign": false,
-          "hasCharIcon": false,
-          "charIcons": []
-        },
-        {
           "name": "「铺满全城」",
           "startTime": "2026-11-26 11",
           "endTime": "2026-12-17 06",
@@ -335,6 +285,36 @@
           "startTime": "2026-12-04 05",
           "endTime": "2026-12-17 06",
           "type": "gray",
+          "icons": [],
+          "hasDollarSign": false,
+          "hasCharIcon": false,
+          "charIcons": []
+        },
+        {
+          "name": "「异象竞逐」、「昔日旧影」",
+          "startTime": "2026-12-17 11",
+          "endTime": "2027-01-28 06",
+          "type": "orange",
+          "icons": [],
+          "hasDollarSign": false,
+          "hasCharIcon": false,
+          "charIcons": []
+        },
+        {
+          "name": "「活力焕能」",
+          "startTime": "2026-12-21 05",
+          "endTime": "2027-01-04 05",
+          "type": "gray",
+          "icons": [],
+          "hasDollarSign": false,
+          "hasCharIcon": false,
+          "charIcons": []
+        },
+        {
+          "name": "「零度同行」",
+          "startTime": "2026-12-25 10",
+          "endTime": "2027-01-28 06",
+          "type": "orange",
           "icons": [],
           "hasDollarSign": false,
           "hasCharIcon": false,
