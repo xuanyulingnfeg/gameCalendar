@@ -224,29 +224,40 @@
       },
       "activities": [
         {
-          "name": "曳尔沐、真红 - 限定棋盘",
-          "startTime": "2026-11-05 11",
-          "endTime": "2026-11-26 06",
+          "name": "妮夏、伊洛伊 - 限定棋盘",
+          "startTime": "2026-12-17 11",
+          "endTime": "2027-01-07 06",
           "type": "red",
           "icons": [],
           "hasDollarSign": false,
           "hasCharIcon": true,
           "charIcons": [
-            "./yh/yeermu.png",
-            "./yh/zhenhong.png"
+            "./yh/nixia.png",
+            "./yh/yiluoyi.png"
           ]
         },
         {
-          "name": "EXE、卡厄斯 - 限定棋盘",
-          "startTime": "2026-11-26 11",
+          "name": "伊洛伊 - 限定棋盘",
+          "startTime": "2026-12-17 11",
+          "endTime": "2027-01-28 06",
+          "type": "red",
+          "icons": [],
+          "hasDollarSign": false,
+          "hasCharIcon": true,
+          "charIcons": [
+            "./yh/yiluoyi.png"
+          ]
+        },
+        {
+          "name": "绘莉 - 限定棋盘",
+          "startTime": "2027-01-07 11",
           "endTime": "2026-12-17 06",
           "type": "red",
           "icons": [],
           "hasDollarSign": false,
           "hasCharIcon": true,
           "charIcons": [
-            "./yh/exe.png",
-            "./yh/kaesi.png"
+            "./yh/huili.png"
           ]
         },
         {
