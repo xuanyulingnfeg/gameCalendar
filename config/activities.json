@@ -237,27 +237,16 @@
           ]
         },
         {
-          "name": "伊洛伊 - 限定棋盘",
-          "startTime": "2026-12-17 11",
+          "name": "绘莉、残虹 - 限定棋盘",
+          "startTime": "2027-01-07 11",
           "endTime": "2027-01-28 06",
           "type": "red",
           "icons": [],
           "hasDollarSign": false,
           "hasCharIcon": true,
           "charIcons": [
-            "./yh/yiluoyi.png"
-          ]
-        },
-        {
-          "name": "绘莉 - 限定棋盘",
-          "startTime": "2027-01-07 11",
-          "endTime": "2026-12-17 06",
-          "type": "red",
-          "icons": [],
-          "hasDollarSign": false,
-          "hasCharIcon": true,
-          "charIcons": [
-            "./yh/huili.png"
+            "./yh/huili.png",
+            "./yh/canhong.png"
           ]
         },
         {
